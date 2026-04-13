@@ -1,0 +1,85 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# IDE / 编辑器
+../llm_project/.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.vs/
+*.suo
+*.user
+
+# 环境变量 / 密码
+.env
+.env.local
+.env.*.local
+config.ini
+secret.json
+password*
+key.json
+
+# 依赖包
+node_modules/
+vendor/
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 构建产物
+dist/
+build/
+out/
+target/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# 大文件 / 不需要上传
+*.zip
+*.rar
+*.tar.gz
+*.7z
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+
+# 本地测试文件
+local/
+test/
+temp/
+tmp/
+
+verctor_data
