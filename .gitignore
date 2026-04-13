@@ -16,6 +16,7 @@ Thumbs.db
 .vs/
 *.suo
 *.user
+.idea
 
 # 环境变量 / 密码
 .env
